@@ -1,0 +1,39 @@
+*{
+    margin: 0px;
+    border: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: gainsboro;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+h2{
+    text-align: center;
+    padding: 20px;
+}
+
+h3, p{
+    padding: 10px;
+}
+
+.nav-bar{
+    background-color: black;
+    height: 50px;
+    position: sticky;
+    text-align: center;
+    top: 0px;
+    width: 100%;
+}
+
+.nav-bar li{
+    display: inline-block;
+    margin-top: 18px;
+    margin-right: 50px;
+}
+
+.nav-bar a{
+    color: white;
+    text-decoration: none;
+}
